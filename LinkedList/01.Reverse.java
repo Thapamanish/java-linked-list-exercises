@@ -10,32 +10,9 @@ class Node{
 }
 
 class Main{
-	static Node head;
+	Node head;
 
-	public static void printList(){
-	Node curr = head;
-	while(curr != null){
-		System.out.print(curr.data + " ");
-		curr = curr.next;
-	}
-
-	System.out.println();
-
-	}
-	
-	public static void pushEnd(int data){
-		if(head == null){
-			head = new Node(data);
-			return;	
-		}
-		Node curr = head;
-		while(curr.next != null){
-			curr = curr.next;
-		}
-		curr.next = new Node(data);
-	}
-
-	public static void reverse(){
+	public void reverse(){
 		Node prev = null;
 		Node curr = head;
 		while(curr != null){
@@ -47,6 +24,31 @@ class Main{
 		head = prev;
 
 	}
+
+	public void printList(){
+	Node curr = head;
+	while(curr != null){
+		System.out.print(curr.data + " ");
+		curr = curr.next;
+	}
+
+	System.out.println();
+
+	}
+	
+	public void pushEnd(int data){
+		if(head == null){
+			head = new Node(data);
+			return;	
+		}
+		Node curr = head;
+		while(curr.next != null){
+			curr = curr.next;
+		}
+		curr.next = new Node(data);
+	}
+
+
 
 	public static void main(String[] args){
 

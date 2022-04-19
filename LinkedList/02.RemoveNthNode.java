@@ -11,31 +11,9 @@ class Node{
 
 
 class Main{
-	static Node head;
+	Node head;
 
-	public static void printList(){
-		Node curr = head;
-		while(curr != null){
-			System.out.print(curr.data + " ");
-			curr = curr.next;
-		}
-
-		System.out.println();
-	}
-
-	public static void pushEnd(int data){
-		if(head == null ){
-			head = new Node(data);
-			return;
-		}
-		Node curr = head;
-		while(curr.next != null){
-			curr = curr.next;
-		}
-		curr.next = new Node(data);
-	}
-
-	public static void removeNthNode(int n){
+	public void removeNthNode(int n){
 		Node start = new Node(0);
 		start.next = head;
 		Node fast = start;
@@ -55,6 +33,29 @@ class Main{
 		head = start.next;
 	}
 
+	public void printList(){
+		Node curr = head;
+		while(curr != null){
+			System.out.print(curr.data + " ");
+			curr = curr.next;
+		}
+
+		System.out.println();
+	}
+
+	public void pushEnd(int data){
+		if(head == null ){
+			head = new Node(data);
+			return;
+		}
+		Node curr = head;
+		while(curr.next != null){
+			curr = curr.next;
+		}
+		curr.next = new Node(data);
+	}
+
+	
 
 	public static void main(String[] args){
 		Main ll = new Main();

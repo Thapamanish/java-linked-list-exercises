@@ -12,7 +12,7 @@ class Node{
 
 class Main{
 	
-	static Node head;
+	Node head;
 
 	public void middleNode(){
 		Node slow = head;
@@ -55,7 +55,7 @@ class Main{
 		ll.pushEnd(30);
 		ll.pushEnd(40);
 		ll.pushEnd(50);
-		ll.pushEnd(60);
+		ll.pushEnd(60); 
 
 		ll.printList();
 
